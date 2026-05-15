@@ -1,6 +1,7 @@
 import { ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { createSharedComposable } from '@vueuse/core'
+import { defineShortcuts } from '@nuxt/ui/runtime/composables/defineShortcuts'
 
 const _useDashboard = () => {
   const route = useRoute()
